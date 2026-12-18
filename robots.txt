@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://felixsaretzky.github.io/sitemap.xml
+Sitemap: https://felixsaretzky.com/sitemap.xml

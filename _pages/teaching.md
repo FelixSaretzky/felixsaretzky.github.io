@@ -12,4 +12,4 @@ nav_order: 1
 
 I design and run the hands-on exercise track for this course. Students work on interactive Python notebooks directly in the browser, nothing to install: each exercise states target values for self-checking; submissions are reviewed and discussed in class, followed by a short quiz.
 
-[Exercise notebooks](https://felixsaretzky.github.io/fundamentals-network-theory-exercises/){:target="_blank"}
+[Exercise notebooks](https://felixsaretzky.com/fundamentals-network-theory-exercises/){:target="_blank"}

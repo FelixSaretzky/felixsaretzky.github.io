@@ -1,6 +1,6 @@
 # Agent guide for felixsaretzky.github.io
 
-Felix Saretzky's personal academic website. Jekyll site, originally based on the al-folio theme and trimmed down to what the site uses. Live at https://felixsaretzky.github.io/.
+Felix Saretzky's personal academic website. Jekyll site, originally based on the al-folio theme and trimmed down to what the site uses. Live at https://felixsaretzky.com/ (formerly https://felixsaretzky.github.io/, which redirects).
 
 ## Structure
 
@@ -38,5 +38,7 @@ JEKYLL_ENV=production bundle exec jekyll build
 - Do not hide text for search engines. Research topics for Google live in `knows_about` and `description` in `_config.yml` (structured data and meta tags).
 
 ## Deploy
+
+Custom domain `felixsaretzky.com` (registrar and DNS at Cloudflare, records set to DNS only, domain verified in GitHub Pages settings). The `CNAME` file in the repo root must stay, the build copies it to `gh-pages`.
 
 `.github/workflows/deploy.yml` runs on every push to `main`: Jekyll build, PurgeCSS, fresh `?v=` hashes for the purged CSS files, then deploy to the `gh-pages` branch. GitHub Pages lets browsers cache pages for up to 10 minutes.
